@@ -1,0 +1,186 @@
+body{
+      margin: 0px;
+    }
+    #main{
+      width: 30%;
+      height: 650px;
+      background-color: rgb(236, 193, 100);
+    }
+    .reddi{
+      margin-top: 0px;
+      margin-left: 40px;
+      margin-bottom: 0px;
+      padding-top: 40px;
+      font-weight: bold;
+      font-style: arial;
+      font-size: larger;
+    }
+    .rooster{
+      margin-top: 0px;
+      margin-left: 30px;
+      margin-bottom: 40px;
+      font-weight: bold;
+      font-style: arial;
+      font-size: larger;
+    }
+    #border{
+      float: inline-start;
+      margin-left: 30px;
+      height: 130px;
+      border: 1px solid orangered;
+    }
+    p{
+      margin-top: 0px;
+      margin-bottom: 5px;
+      margin-left: 50px;
+    }
+    a{
+      text-decoration: none;
+      color: black;
+      position: relative;
+    }
+    a:hover{
+      text-decoration: underline;
+      color: orangered;
+    }
+    a:active::before{
+      content: none;
+      display: inline-block;
+      width: 5px;
+      height: 5px;
+      background-color: orangered;
+      margin-right: 20px;
+      vertical-align: baseline;
+    }
+    button{
+      margin-left: 70px;
+      margin-top: 50px;
+      background-color: orangered;
+      color: white;
+      cursor: pointer;
+      border: none;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      padding-left: 10px;
+      padding-right: 10px;
+      border-radius: 3px;
+      transition: 0.25s;
+    }
+    button:hover{
+      background-color: white;
+      color: orangered;
+      
+    }
+    #location{
+      background-color: black;
+      width: 15px;
+      height: 20px;
+      float: left;
+      margin-left: 40px;
+      margin-top: 120px;
+    }
+    .place{
+      margin-top: 30px;
+      padding-left: 20px;
+      width: 100px;
+    }
+    #phone{
+      background-color: black;
+      width: 20px;
+      height: 20px;
+      float: left;
+      margin-left: 40px;
+      margin-top: 20px;
+      color: white;
+    }
+    .number{
+      margin-top: 30px;
+      padding-left: 20px;
+    }
+    .email{
+      background-color: black;
+      color: white;
+      margin-top: 30px;
+    }
+    .email:hover{
+      background-color: black;
+      color: white;
+    }
+
+    #organic{
+      width: 70%;
+      height: 650px;
+      background-color: orangered;
+      float: right;
+      margin-top: -650px;
+    }
+    #meal{
+      background-image: url(images/Chicken_Whole_in_BBQ__Without_skin-05326cd0a92b.jpg);
+      background-size: cover;
+      background-position: center;
+      width: 944px;
+      height: 350px;
+      float: right;
+    }
+    #meal h1{
+      margin-left: 50px;
+      margin-top: 120px;
+      color: white;
+    }
+    #off-sale{
+      width: 944px;
+      height: 20px;
+      background-color: black;
+      opacity: 0.7;
+    }
+    .a{
+      color: white;
+      float: left;
+    }
+    #off-sale button{
+      margin-top: 0px;
+      margin-left: 20px;
+      padding: 0px 0px 0px 0px;
+      height: 18px;
+      width: 100px;
+      border-radius: 3px;
+      background-color: lawngreen;
+      color: white;
+    }
+
+    #foods{
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-gap: 10px;
+      border: 1px solid orangered;
+    }
+
+    #foods div{
+      /* background-color: lightblue; */
+      width: 220px;
+      height: 180px;
+      margin-left: 10px;
+      margin-top: 10px;
+    }
+    #foods img{
+      width: 220px;
+      height: 150px;
+    }
+    #foods p{
+      margin-left: 0;
+      float: inline-start;
+    }
+    #foods .arrow{
+      width: 50px;
+      height: 20px;
+      background-color: rgba(80, 77, 77, .6);
+      margin-top: 0px;
+      margin-left: 115px;
+      border-radius: 0;
+      padding: 0;
+      font-size: 20px;
+    }
+    #foods .arrow:hover{
+      background-color: rgba(80, 77, 77, .6);
+      color: white;
+    }
